@@ -1,6 +1,64 @@
-:root{color-scheme:dark;--bg:#0e1318;--panel:#17212b;--text:#edf2f7;--muted:#abb9c6;--accent:#62d6e8;--rule:#314552}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
-main{max-width:46rem;margin:auto;padding:2.5rem 1.25rem 3rem}header{border-bottom:1px solid var(--rule);padding-bottom:1.5rem;margin-bottom:1.75rem}.brand{color:var(--accent);font-weight:750;text-decoration:none;letter-spacing:.025em}
-h1{font-size:2rem;line-height:1.15;margin:1.25rem 0 .6rem}h2{font-size:1.22rem;line-height:1.4;color:var(--accent);margin:2rem 0 .5rem}p{margin:.6rem 0 1rem}a{color:var(--accent);overflow-wrap:anywhere}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}ul{padding-left:1.3rem}li{margin:.35rem 0}.muted,.date{color:var(--muted)}.date{font-size:.9rem}.lede{font-size:1.12rem}.links{display:grid;gap:.7rem;margin:1.5rem 0}.links a{display:block;border:1px solid var(--rule);background:var(--panel);padding:1rem;border-radius:.65rem;text-decoration:none;font-weight:650}.links a span{display:block;color:var(--muted);font-size:.92rem;font-weight:400}footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:1rem;color:var(--muted);font-size:.9rem}nav{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;margin-bottom:1rem}nav a{display:inline-block;padding:.3rem 0}strong{font-weight:700}@media(max-width:400px){main{padding-top:1.5rem}h1{font-size:1.8rem}}
+/* Keep bundled information pages in step with MenuTheme's warm office palette. */
+:root {
+  color-scheme: dark;
+  --bg: #112425;
+  --raised: #182f2f;
+  --panel: #223938;
+  --panel-selected: #294a4a;
+  --text: #f7f2e3;
+  --muted: #a8bdb5;
+  --accent: #6eccc9;
+  --gold: #deb363;
+  --rule: rgba(94, 117, 105, .65);
+  --shadow: rgba(6, 14, 14, .24);
+}
 
-.eyebrow{margin:1.5rem 0 .5rem;color:var(--muted);font-size:.78rem;font-weight:700;letter-spacing:.09em}.credit{background:var(--panel);border:1px solid var(--rule);border-radius:1rem;padding:1.25rem;margin:1rem 0}.credit h2{margin:0 0 .65rem;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}.credit p:last-child{margin-bottom:0}.creator{font-size:1.35rem;line-height:1.35;font-weight:700}header .eyebrow+h1{margin-top:.5rem}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 46rem; margin: auto; padding: 2.5rem 1.25rem 3rem; }
+header { border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; margin-bottom: 1.75rem; }
+.brand { color: var(--gold); font-weight: 750; text-decoration: none; letter-spacing: .025em; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 1.25rem 0 .6rem; }
+h2 { font-size: 1.22rem; line-height: 1.4; color: var(--text); margin: 2rem 0 .5rem; }
+p { margin: .6rem 0 1rem; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+ul { padding-left: 1.3rem; }
+li { margin: .35rem 0; }
+.muted, .date { color: var(--muted); }
+.date { font-size: .9rem; }
+.lede { font-size: 1.12rem; }
+.links { display: grid; gap: .7rem; margin: 1.5rem 0; }
+.links a {
+  display: block;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  color: var(--text);
+  padding: 1rem;
+  border-radius: .85rem;
+  text-decoration: none;
+  font-weight: 650;
+  box-shadow: 0 3px 0 var(--shadow);
+}
+.links a:hover, .links a:focus-visible { background: var(--panel-selected); }
+.links a span { display: block; color: var(--muted); font-size: .92rem; font-weight: 400; }
+footer { border-top: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 1rem; color: var(--muted); font-size: .9rem; }
+nav { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin-bottom: 1rem; }
+nav a { display: inline-block; padding: .3rem 0; }
+strong { font-weight: 700; }
+.eyebrow { margin: 1.5rem 0 .5rem; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .09em; }
+.credit { background: var(--panel); border: 1px solid var(--rule); border-radius: 1rem; padding: 1.25rem; margin: 1rem 0; box-shadow: 0 3px 0 var(--shadow); }
+.credit h2 { color: var(--gold); margin: 0 0 .65rem; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; }
+.credit p:last-child { margin-bottom: 0; }
+.creator { font-size: 1.35rem; line-height: 1.35; font-weight: 700; }
+header .eyebrow + h1 { margin-top: .5rem; }
+@media (max-width: 400px) {
+  main { padding-top: 1.5rem; }
+  h1 { font-size: 1.8rem; }
+}
