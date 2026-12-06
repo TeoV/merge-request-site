@@ -29,6 +29,16 @@ h2 { font-size: 1.22rem; line-height: 1.4; color: var(--text); margin: 2rem 0 .5
 p { margin: .6rem 0 1rem; }
 a { color: var(--accent); overflow-wrap: anywhere; }
 a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+.store-link {
+  display: inline-block;
+  padding: .55rem 1rem;
+  border-radius: .6rem;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 750;
+  text-decoration: none;
+}
+.store-link:hover { text-decoration: underline; }
 ul { padding-left: 1.3rem; }
 li { margin: .35rem 0; }
 .muted, .date { color: var(--muted); }
